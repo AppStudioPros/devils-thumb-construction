@@ -4,6 +4,7 @@ import { useState, FormEvent } from 'react';
 import Image from 'next/image';
 import PageHero from '@/components/shared/PageHero';
 import FadeIn from '@/components/shared/FadeIn';
+import { mailingAddress, mailingCityLine } from '@/lib/seo/config';
 
 export default function ContactClient() {
   const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -91,6 +92,13 @@ export default function ContactClient() {
                       720-322-6899
                     </a>
                   </div>
+                  <address className="not-italic text-[#13251e]">
+                    <span className="font-medium">Mailing address</span><br />
+                    Devils Thumb Construction<br />
+                    Attn: John Kennedy<br />
+                    {mailingAddress.streetAddress}<br />
+                    {mailingCityLine}
+                  </address>
                 </div>
 
                 <h3 id="project-inquiry" className="scroll-mt-32 text-2xl font-bold text-[#13251e] font-[Montserrat] mb-6">Request a Free Consultation</h3>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { mailingAddress, mailingAddressText } from "@/lib/seo/config";
 
 export const metadata: Metadata = {
   title: "Terms of Service | Devil's Thumb Construction",
@@ -14,7 +15,7 @@ export default function TermsPage() {
           Terms of Service
         </h1>
         <p style={{ color: "#8a9490", fontSize: "0.88rem", marginBottom: 40 }}>
-          Effective date: September 17, 2026 &nbsp;|&nbsp; Devil&apos;s Thumb Construction &nbsp;|&nbsp; Nederland, CO
+          Effective date: September 17, 2026 &nbsp;|&nbsp; Devil&apos;s Thumb Construction &nbsp;|&nbsp; Mailing city: {mailingAddress.addressLocality}, {mailingAddress.addressRegion}
         </p>
 
         {[
@@ -60,7 +61,7 @@ export default function TermsPage() {
           },
           {
             title: "Contact",
-            body: `Questions about these Terms? Reach us at:\n\nDevils Thumb Construction\nPO Box 1575, Nederland, CO 80466\nPhone: 720-322-6899\nEmail: j.kennedy@devilsthumbconstruction.com`,
+            body: `Questions about these Terms? Reach us at:\n\nMailing address:\nDevils Thumb Construction\nAttn: John Kennedy\n${mailingAddressText}\nPhone: 720-322-6899\nEmail: j.kennedy@devilsthumbconstruction.com`,
           },
         ].map(({ title, body }) => (
           <section key={title} style={{ marginBottom: 36 }}>

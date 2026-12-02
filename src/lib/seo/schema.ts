@@ -1,4 +1,4 @@
-import { siteConfig } from "./config";
+import { mailingAddress, siteConfig } from "./config";
 
 /** Reusable schema builders — use @graph arrays to connect entities cleanly */
 
@@ -28,22 +28,21 @@ export function buildOrganizationSchema() {
       "@type": "ImageObject",
       url: siteConfig.logo,
     },
-    address: {
-      "@type": "PostalAddress",
-      streetAddress: "22047 Highway 119",
-      addressLocality: "Nederland",
-      addressRegion: "CO",
-      postalCode: "80466",
-      addressCountry: "US",
-    },
-    contactPoint: {
-      "@type": "ContactPoint",
-      telephone: siteConfig.phoneE164,
-      email: siteConfig.email,
-      contactType: "customer service",
-      areaServed: "CO",
-      availableLanguage: "English",
-    },
+    contactPoint: [
+      {
+        "@type": "ContactPoint",
+        telephone: siteConfig.phoneE164,
+        email: siteConfig.email,
+        contactType: "customer service",
+        areaServed: "CO",
+        availableLanguage: "English",
+      },
+      {
+        "@type": "PostalAddress",
+        contactType: "mailing address",
+        ...mailingAddress,
+      },
+    ],
     areaServed: siteConfig.serviceAreas.map((city) => ({
       "@type": "City",
       name: city,

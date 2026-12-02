@@ -3,7 +3,7 @@ import PageHero from "@/components/shared/PageHero";
 import FadeIn from "@/components/shared/FadeIn";
 import { JsonLd } from "@/components/JsonLd";
 import { buildWebPageSchema, buildBreadcrumbSchema, toGraph } from "@/lib/seo/schema";
-import { siteConfig } from "@/lib/seo/config";
+import { mailingAddressText, siteConfig } from "@/lib/seo/config";
 import Link from "next/link";
 
 export const metadata: Metadata = {
@@ -138,7 +138,7 @@ const faqs: { category: string; items: FaqItem[] }[] = [
     items: [
       {
         q: "Who is Devils Thumb Construction?",
-        a: "Devils Thumb Construction is a Colorado LLC-registered general contractor based in Nederland, CO, serving the Front Range within approximately 40 miles of Arvada. Founded in 2024, the company handles residential and light commercial construction, including new homes, remodels, additions, garages, ADUs, basement finishing, and licensed electrical, plumbing, and HVAC work. Contact: 720-322-6899.",
+        a: `Devils Thumb Construction is a Colorado LLC-registered general contractor serving the Front Range within approximately 40 miles of Arvada. Founded in 2024, the company handles residential and light commercial construction, including new homes, remodels, additions, garages, ADUs, basement finishing, and licensed electrical, plumbing, and HVAC work. Our mailing address is ${mailingAddressText}. Contact: 720-322-6899.`,
         link: { text: "Learn more about us", href: "/about" },
       },
       {

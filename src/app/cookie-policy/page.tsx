@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { mailingAddress } from "@/lib/seo/config";
 
 export const metadata: Metadata = {
   title: "Cookie Policy | Devil's Thumb Construction",
@@ -14,7 +15,7 @@ export default function CookiePolicyPage() {
           Cookie Policy
         </h1>
         <p style={{ color: "#8a9490", fontSize: "0.88rem", marginBottom: 40 }}>
-          Effective date: September 17, 2026 &nbsp;|&nbsp; Devil&apos;s Thumb Construction &nbsp;|&nbsp; Nederland, CO
+          Effective date: September 17, 2026 &nbsp;|&nbsp; Devil&apos;s Thumb Construction &nbsp;|&nbsp; Mailing city: {mailingAddress.addressLocality}, {mailingAddress.addressRegion}
         </p>
 
         {[
