@@ -140,7 +140,7 @@ First: pull the permit. Don't try to scope around it. Unpermitted work that does
 
 Second: work with a contractor who already knows these requirements and factors them into the scope from the start. CWRC compliance isn't something to add on after the bid is written. It should be built into how the project is designed and estimated.
 
-We work in Nederland, Boulder County, and the Front Range mountain communities regularly. We know which zones require what, and we handle the permit process. If you're starting to plan a project, call us before you finalize anything. (720) 322-6899.
+We work in Nederland, Boulder County, and the Front Range mountain communities regularly. We know which zones require what, and we handle the permit process. If you're starting to plan a project, call us before you finalize anything. 720-322-6899.
     `.trim(),
   },
   {
@@ -185,7 +185,7 @@ Honestly, this matters if you're planning a significant renovation. Mountain hom
 
 If you're spending on a renovation anyway, the incremental cost of doing it in a way that reads well in this market is almost always worth it.
 
-We work in this style regularly throughout Boulder County and the Front Range. If you want to talk through what a project might look like in a home similar to yours, give us a call. (720) 322-6899.
+We work in this style regularly throughout Boulder County and the Front Range. If you want to talk through what a project might look like in a home similar to yours, give us a call. 720-322-6899.
     `.trim(),
   },
   {
@@ -240,7 +240,7 @@ Home offices are still the most-requested basement finish in the mountain market
 
 On cost: expect $40 to $80 per square foot for a standard finish in Boulder County. Radon mitigation, egress window excavation, and higher elevation material and labor costs push that number up compared to metro averages. Budget conservatively and confirm before you commit.
 
-Every basement is different. Get an honest assessment of what yours would actually take before you finalize any plans. Call us at (720) 322-6899.
+Every basement is different. Get an honest assessment of what yours would actually take before you finalize any plans. Call us at 720-322-6899.
     `.trim(),
   },
   {
