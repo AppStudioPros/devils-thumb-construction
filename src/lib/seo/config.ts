@@ -4,8 +4,8 @@
  */
 
 export const mailingAddress = {
-  streetAddress: "14143 Denver West Parkway, Suite 100 #3002",
-  addressLocality: "Golden",
+  streetAddress: "14143 Denver W Pkwy 100 3002",
+  addressLocality: "Lakewood",
   addressRegion: "CO",
   postalCode: "80401",
   addressCountry: "US",
