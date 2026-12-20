@@ -25,6 +25,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...locationPages,
     { url: `${base}/projects` },
     { url: `${base}/blog` },
+    { url: `${base}/blog/planning-home-addition-golden-arvada-boulder` },
     { url: `${base}/faq` },
     { url: `${base}/contact` },
   ];
